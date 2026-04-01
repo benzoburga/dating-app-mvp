@@ -1,0 +1,6 @@
+import 'package:flutter/material.dart';
+class SearchPage extends StatelessWidget {
+  const SearchPage({super.key});
+  @override
+  Widget build(BuildContext context) => const SafeArea(child: Center(child: Text('Search', style: TextStyle(fontSize: 28, fontWeight: FontWeight.w700))));
+}
